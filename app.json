@@ -1,0 +1,18 @@
+{
+  "name": "SFDC Web Deploy Tool",
+  "description": "Browser-based Salesforce metadata deployer and org compare tool. No install required — authenticate via Salesforce OAuth.",
+  "repository": "https://github.com/your-username/sfdc-web-deploy-tool",
+  "keywords": ["salesforce", "metadata", "deploy", "oauth", "fastapi"],
+  "image": "heroku/python",
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ],
+  "env": {
+    "SF_CLIENT_ID": {
+      "description": "Salesforce Connected App Client ID (consumer key) used for OAuth implicit flow.",
+      "required": true
+    }
+  }
+}
